@@ -1,7 +1,7 @@
 (function () {
   // ============ 统一配置，修改这里即可 ============
-  var DOMAIN = 'https://js.ptengine.com';
-  var COMMON_SCRIPTS = [''];
+  var DOMAIN = 'https://js.ptengine.jp';
+  var COMMON_SCRIPTS = ['57117aa6'];
   // 特定页面加载额外脚本（路径匹配）
   var PAGE_EXTRA_SCRIPTS = {
     // '/index.html': [''],
